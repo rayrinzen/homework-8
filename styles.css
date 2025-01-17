@@ -1,0 +1,84 @@
+
+.container {
+  /* Батьківський контейнер має бути достатньо широким, щоб вмістити всі чотири блоки */
+  overflow: hidden; /* Забезпечуємо, щоб контейнер обгортав всі плаваючі блоки */
+}
+
+.block-default {
+  width: 200px; /* Встановіть ширину кожного блоку */
+  height: 40px; /* Встановіть висоту кожного блоку */
+  margin: 10px; /* Додайте відступи для візуального розділення блоків */
+  background-color: #a3a8cc; /* Колір фону для кращої видимості блоків */
+  border: 1px solid #3e4da0; /* Рамка блоків */
+}
+
+.left {
+  float: left; /* Це змусить блоки обтікати зліва */
+}
+
+.right {
+  float: right; /* Це змусить блоки обтікати справа */
+}
+
+
+
+
+
+
+.block-large {
+  float: right; 
+  width: 200px; 
+  height: 90px; 
+  margin: 10px; 
+  background-color: #a3a8cc;
+  border: 1px solid #3e4da0;
+  
+}
+
+.block-small-wrapper {
+  float: right; 
+  width: 100px; 
+ 
+  margin-right: 20px
+}
+
+.block-small {
+  width: 200px; 
+  height: 40px; 
+  margin: 10px; 
+  background-color: #a3a8cc; 
+  border: 1px solid #3e4da0; 
+  
+}
+
+
+
+
+
+
+
+.container-default {
+    
+  width: 400px; /* Ширина контейнера, зависит от ширины всех блоков */
+  margin: 0 auto; /* Центрируем контейнер по горизонтали */
+ margin-top: 10px;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
